@@ -35,7 +35,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "viem": "^2.38.0"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "typescript": "^5.8.3",
